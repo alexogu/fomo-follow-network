@@ -10,5 +10,3 @@ Which Fomo traders are the most influential based on who follows who.
 - `figures/` - charts used in the Medium post
 
 Run: `pip install pandas networkx matplotlib` then `python analysis.py`
-
-Data collected from fomo.family on Dec 8, 2026.
